@@ -60,18 +60,6 @@
         "question_type": "How"
     },
     {
-        "question_id": 3497,
-        "image_name": "synpic53228.jpg",
-        "image_organ": "CHEST",
-        "answer": 12,
-        "answer_type": "OPEN",
-        "question_type_origin": "COUNT",
-        "question": "How many ribs are there?",
-        "phrase_type": "frame",
-        "image_id": "53228",
-        "question_type": "How"
-    },
-    {
         "question_id": 319,
         "image_name": "synpic40464.jpg",
         "image_organ": "ABD",
@@ -81,102 +69,6 @@
         "question": "How would you describe the spleen abnormality",
         "phrase_type": "para",
         "image_id": "40464",
-        "question_type": "How"
-    },
-    {
-        "question_id": 549,
-        "image_name": "synpic21604.jpg",
-        "image_organ": "ABD",
-        "answer": "5 cm",
-        "answer_type": "OPEN",
-        "question_type_origin": "SIZE",
-        "question": "How big is/are the liver lesion? -open",
-        "phrase_type": "frame",
-        "image_id": "21604",
-        "question_type": "How"
-    },
-    {
-        "question_id": 1107,
-        "image_name": "synpic49027.jpg",
-        "image_organ": "HEAD",
-        "answer": "ring enhancing lesion",
-        "answer_type": "OPEN",
-        "question_type_origin": "ATTRIB",
-        "question": "How would you describe the lesion?",
-        "phrase_type": "frame",
-        "image_id": "49027",
-        "question_type": "How"
-    },
-    {
-        "question_id": 1306,
-        "image_name": "synpic45634.jpg",
-        "image_organ": "HEAD",
-        "answer": "Loculated",
-        "answer_type": "OPEN",
-        "question_type_origin": "ATTRIB",
-        "question": "How would you describe the lesions?",
-        "phrase_type": "frame",
-        "image_id": "45634",
-        "question_type": "How"
-    },
-    {
-        "question_id": 1955,
-        "image_name": "synpic19232.jpg",
-        "image_organ": "CHEST",
-        "answer": "Smooth",
-        "answer_type": "OPEN",
-        "question_type_origin": "ATTRIB",
-        "question": "How would you describe the borders of the lesion?",
-        "phrase_type": "frame",
-        "image_id": "19232",
-        "question_type": "How"
-    },
-    {
-        "question_id": 2070,
-        "image_name": "synpic48091.jpg",
-        "image_organ": "HEAD",
-        "answer": "Isointense",
-        "answer_type": "OPEN",
-        "question_type_origin": "ATTRIB",
-        "question": "How would you describe the mass?",
-        "phrase_type": "frame",
-        "image_id": "48091",
-        "question_type": "How"
-    },
-    {
-        "question_id": 2102,
-        "image_name": "synpic27646.jpg",
-        "image_organ": "CHEST",
-        "answer": "Micronodular",
-        "answer_type": "OPEN",
-        "question_type_origin": "ATTRIB",
-        "question": "How would you describe the distributions?",
-        "phrase_type": "frame",
-        "image_id": "27646",
-        "question_type": "How"
-    },
-    {
-        "question_id": 3182,
-        "image_name": "synpic18461.jpg",
-        "image_organ": "CHEST",
-        "answer": "Partial silhouetting",
-        "answer_type": "OPEN",
-        "question_type_origin": "ATTRIB",
-        "question": "How would you describe the R heart??",
-        "phrase_type": "frame",
-        "image_id": "18461",
-        "question_type": "How"
-    },
-    {
-        "question_id": 3473,
-        "image_name": "synpic23648.jpg",
-        "image_organ": "ABD",
-        "answer": "Shrunken and nodular",
-        "answer_type": "OPEN",
-        "question_type_origin": "ATTRIB",
-        "question": "How would you describe the liver?",
-        "phrase_type": "frame",
-        "image_id": "23648",
         "question_type": "How"
     },
     {
@@ -217,18 +109,6 @@
     },
     {
         "question_id": 919,
-        "image_name": "synpic47196.jpg",
-        "image_organ": "ABD",
-        "answer": "fat",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the hypoattenuated tissue near/in the skin?",
-        "phrase_type": "frame",
-        "image_id": "47196",
-        "question_type": "What"
-    },
-    {
-        "question_id": 921,
         "image_name": "synpic47196.jpg",
         "image_organ": "ABD",
         "answer": "fat",
@@ -308,18 +188,6 @@
         "question_type_origin": "PRES",
         "question": "What is stranding in this image?",
         "phrase_type": "freeform",
-        "image_id": "43609",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3148,
-        "image_name": "synpic43609.jpg",
-        "image_organ": "ABD",
-        "answer": "fat",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the stranding in the image?",
-        "phrase_type": "frame",
         "image_id": "43609",
         "question_type": "What"
     },
@@ -456,18 +324,6 @@
         "question_type": "What"
     },
     {
-        "question_id": 2309,
-        "image_name": "synpic53867.jpg",
-        "image_organ": "HEAD",
-        "answer": "Calcification",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the outer rim of the mass?",
-        "phrase_type": "frame",
-        "image_id": "53867",
-        "question_type": "What"
-    },
-    {
         "question_id": 3011,
         "image_name": "synpic25587.jpg",
         "image_organ": "CHEST",
@@ -492,30 +348,6 @@
         "question_type": "What"
     },
     {
-        "question_id": 3143,
-        "image_name": "synpic29048.jpg",
-        "image_organ": "CHEST",
-        "answer": "Air",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the filling near/in the soft-tissue density?",
-        "phrase_type": "frame",
-        "image_id": "29048",
-        "question_type": "What"
-    },
-    {
-        "question_id": 2909,
-        "image_name": "synpic48714.jpg",
-        "image_organ": "HEAD",
-        "answer": "Subarachnoid",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the hemorrhage?",
-        "phrase_type": "frame",
-        "image_id": "48714",
-        "question_type": "What"
-    },
-    {
         "question_id": 2577,
         "image_name": "synpic45544.jpg",
         "image_organ": "HEAD",
@@ -525,18 +357,6 @@
         "question": "What is/are the hyperdensity near/in the right?",
         "phrase_type": "frame",
         "image_id": "45544",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3282,
-        "image_name": "synpic46539.jpg",
-        "image_organ": "CHEST",
-        "answer": "hydropneumothorax",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is abnormal in this image?",
-        "phrase_type": "frame",
-        "image_id": "46539",
         "question_type": "What"
     },
     {
@@ -588,30 +408,6 @@
         "question_type": "What"
     },
     {
-        "question_id": 378,
-        "image_name": "synpic20260.jpg",
-        "image_organ": "ABD",
-        "answer": "Atherosclerotic calcification",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the hyperintensity near/in the aorta?",
-        "phrase_type": "frame",
-        "image_id": "20260",
-        "question_type": "What"
-    },
-    {
-        "question_id": 400,
-        "image_name": "synpic49914.jpg",
-        "image_organ": "CHEST",
-        "answer": "Volume loss",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is/are abnormal right lung ?",
-        "phrase_type": "frame",
-        "image_id": "49914",
-        "question_type": "What"
-    },
-    {
         "question_id": 417,
         "image_name": "synpic31400.jpg",
         "image_organ": "CHEST",
@@ -621,90 +417,6 @@
         "question": "What is seen in the lung apices?",
         "phrase_type": "freeform",
         "image_id": "31400",
-        "question_type": "What"
-    },
-    {
-        "question_id": 882,
-        "image_name": "synpic43648.jpg",
-        "image_organ": "ABD",
-        "answer": "Large bowel",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the dark space near/in the Top of the image?",
-        "phrase_type": "frame",
-        "image_id": "43648",
-        "question_type": "What"
-    },
-    {
-        "question_id": 974,
-        "image_name": "synpic49027.jpg",
-        "image_organ": "HEAD",
-        "answer": "moderate edema",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is/are the secondary pathology ?",
-        "phrase_type": "frame",
-        "image_id": "49027",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1030,
-        "image_name": "synpic49027.jpg",
-        "image_organ": "HEAD",
-        "answer": "ring enhancing lesion in the left occipital lobe",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is/are the primary pathology ?",
-        "phrase_type": "frame",
-        "image_id": "49027",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1127,
-        "image_name": "synpic23989.jpg",
-        "image_organ": "CHEST",
-        "answer": "Left Apical Pneumothorax",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is abnormal in this image?",
-        "phrase_type": "frame",
-        "image_id": "23989",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1160,
-        "image_name": "synpic46976.jpg",
-        "image_organ": "CHEST",
-        "answer": "cardiomegaly",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is/are the pathology near/in the image?",
-        "phrase_type": "frame",
-        "image_id": "46976",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1174,
-        "image_name": "synpic31259.jpg",
-        "image_organ": "CHEST",
-        "answer": "sternotomy wires and surgical clips",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the foreign body near/in the lung?",
-        "phrase_type": "frame",
-        "image_id": "31259",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1564,
-        "image_name": "synpic53287.jpg",
-        "image_organ": "HEAD",
-        "answer": "4th ventricle",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is/are the ventricle compressed by the lesion ?",
-        "phrase_type": "frame",
-        "image_id": "53287",
         "question_type": "What"
     },
     {
@@ -720,54 +432,6 @@
         "question_type": "What"
     },
     {
-        "question_id": 1414,
-        "image_name": "synpic59131.jpg",
-        "image_organ": "HEAD",
-        "answer": "Ring enhancing lesion",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the findings near/in the occipital lobe?",
-        "phrase_type": "frame",
-        "image_id": "59131",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1443,
-        "image_name": "synpic26248.jpg",
-        "image_organ": "CHEST",
-        "answer": "Sternal wires",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the hyperdensities near/in the mediastinum?",
-        "phrase_type": "frame",
-        "image_id": "26248",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1455,
-        "image_name": "synpic18896.jpg",
-        "image_organ": "CHEST",
-        "answer": "right sided aortic arch",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the abnormality near the heart on the right side?",
-        "phrase_type": "frame",
-        "image_id": "18896",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1460,
-        "image_name": "synpic23631.jpg",
-        "image_organ": "HEAD",
-        "answer": "cerebellum",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the brain structure  near/in the image shown ?",
-        "phrase_type": "frame",
-        "image_id": "23631",
-        "question_type": "What"
-    },
-    {
         "question_id": 2667,
         "image_name": "synpic31928.jpg",
         "image_organ": "HEAD",
@@ -777,18 +441,6 @@
         "question": "What type of MR image modality is seen?",
         "phrase_type": "freeform",
         "image_id": "31928",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1499,
-        "image_name": "synpic30273.jpg",
-        "image_organ": "ABD",
-        "answer": "Left kidney",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the the bright round organ near/in the patient's left ?",
-        "phrase_type": "frame",
-        "image_id": "30273",
         "question_type": "What"
     },
     {
@@ -804,42 +456,6 @@
         "question_type": "What"
     },
     {
-        "question_id": 1767,
-        "image_name": "synpic50958.jpg",
-        "image_organ": "ABD",
-        "answer": "air fluid level",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the finding in patient's lumen of the intestine?",
-        "phrase_type": "frame",
-        "image_id": "50958",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1772,
-        "image_name": "synpic28277.jpg",
-        "image_organ": "ABD",
-        "answer": "Intestine",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the circular hyperdensities near/in the anterior?",
-        "phrase_type": "frame",
-        "image_id": "28277",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1780,
-        "image_name": "synpic33302.jpg",
-        "image_organ": "CHEST",
-        "answer": "Stomach bubble",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the air under the patient's left hemidiaphragm?",
-        "phrase_type": "frame",
-        "image_id": "33302",
-        "question_type": "What"
-    },
-    {
         "question_id": 1812,
         "image_name": "synpic20626.jpg",
         "image_organ": "HEAD",
@@ -849,18 +465,6 @@
         "question": "What does the least dense region represent",
         "phrase_type": "para",
         "image_id": "20626",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1866,
-        "image_name": "synpic28277.jpg",
-        "image_organ": "ABD",
-        "answer": "Fat",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the hypodensity near/in the periphery of the image?",
-        "phrase_type": "frame",
-        "image_id": "28277",
         "question_type": "What"
     },
     {
@@ -912,18 +516,6 @@
         "question_type": "What"
     },
     {
-        "question_id": 2221,
-        "image_name": "synpic54391.jpg",
-        "image_organ": "HEAD",
-        "answer": "Hemorrhage",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What are the hyperintensities in the image?",
-        "phrase_type": "frame",
-        "image_id": "54391",
-        "question_type": "What"
-    },
-    {
         "question_id": 2228,
         "image_name": "synpic22794.jpg",
         "image_organ": "ABD",
@@ -945,18 +537,6 @@
         "question": "What is pathological about the pancreas?",
         "phrase_type": "frame",
         "image_id": "25105",
-        "question_type": "What"
-    },
-    {
-        "question_id": 2267,
-        "image_name": "synpic12210.jpg",
-        "image_organ": "CHEST",
-        "answer": "nodules",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the pathology near/in the base of the lungs?",
-        "phrase_type": "frame",
-        "image_id": "12210",
         "question_type": "What"
     },
     {
@@ -984,78 +564,6 @@
         "question_type": "What"
     },
     {
-        "question_id": 2885,
-        "image_name": "synpic42157.jpg",
-        "image_organ": "ABD",
-        "answer": "Diverticuli",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the findings located in the sigmoid colon?",
-        "phrase_type": "frame",
-        "image_id": "42157",
-        "question_type": "What"
-    },
-    {
-        "question_id": 2889,
-        "image_name": "synpic60703.jpg",
-        "image_organ": "HEAD",
-        "answer": "Basal Ganglia",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS, PRES",
-        "question": "What is the edematous area located in the brain?",
-        "phrase_type": "frame",
-        "image_id": "60703",
-        "question_type": "What"
-    },
-    {
-        "question_id": 2895,
-        "image_name": "synpic22020.jpg",
-        "image_organ": "ABD",
-        "answer": "Psoas Major Muscle",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the muscle near the vertebrae?",
-        "phrase_type": "frame",
-        "image_id": "22020",
-        "question_type": "What"
-    },
-    {
-        "question_id": 2942,
-        "image_name": "synpic22828.jpg",
-        "image_organ": "ABD",
-        "answer": "Calcified atherosclerosis",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What are the hyperintensities surrounding the aorta?",
-        "phrase_type": "freeform",
-        "image_id": "22828",
-        "question_type": "What"
-    },
-    {
-        "question_id": 2982,
-        "image_name": "synpic31928.jpg",
-        "image_organ": "HEAD",
-        "answer": "right subdural hematoma",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is abnormal in this image?",
-        "phrase_type": "frame",
-        "image_id": "31928",
-        "question_type": "What"
-    },
-    {
-        "question_id": 2986,
-        "image_name": "synpic43609.jpg",
-        "image_organ": "ABD",
-        "answer": "Appendix",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the edematous organ in this image?",
-        "phrase_type": "frame",
-        "image_id": "43609",
-        "question_type": "What"
-    },
-    {
         "question_id": 2989,
         "image_name": "synpic47191.jpg",
         "image_organ": "ABD",
@@ -1077,186 +585,6 @@
         "question": "What was probably found incidentally on this image?",
         "phrase_type": "freeform",
         "image_id": "60543",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3034,
-        "image_name": "synpic27198.jpg",
-        "image_organ": "ABD",
-        "answer": "calcifications",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the enhancement in the lesion?",
-        "phrase_type": "frame",
-        "image_id": "27198",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3079,
-        "image_name": "synpic42951.jpg",
-        "image_organ": "HEAD",
-        "answer": "small subdural hematoma with cerebral edema",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is pathological in this image?",
-        "phrase_type": "frame",
-        "image_id": "42951",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3103,
-        "image_name": "synpic58547.jpg",
-        "image_organ": "HEAD",
-        "answer": "MS plaques",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What are the lesions?",
-        "phrase_type": "frame",
-        "image_id": "58547",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3130,
-        "image_name": "synpic60831.jpg",
-        "image_organ": "HEAD",
-        "answer": "abnormal hyperintensity in the right occipital lobe",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is abnormal in this image?",
-        "phrase_type": "frame",
-        "image_id": "60831",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3226,
-        "image_name": "synpic47196.jpg",
-        "image_organ": "ABD",
-        "answer": "Psoas muscles",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the hypointense structures near/in the vertebral column?",
-        "phrase_type": "frame",
-        "image_id": "47196",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3292,
-        "image_name": "synpic22037.jpg",
-        "image_organ": "CHEST",
-        "answer": "a catheter",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the foreign body near/in the subclavian vein?",
-        "phrase_type": "frame",
-        "image_id": "22037",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3324,
-        "image_name": "synpic31259.jpg",
-        "image_organ": "CHEST",
-        "answer": "left lobe mass 1.5 x 1.8 cm",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is abnormal in this image?",
-        "phrase_type": "frame",
-        "image_id": "31259",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3330,
-        "image_name": "synpic19853.jpg",
-        "image_organ": "ABD",
-        "answer": "nephroblastomatosis",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the lesion near/in the posterolateral L kidney?",
-        "phrase_type": "frame",
-        "image_id": "19853",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3338,
-        "image_name": "synpic19853.jpg",
-        "image_organ": "ABD",
-        "answer": "contrast",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the hyperintensities near/in the bilateral kidneys?",
-        "phrase_type": "frame",
-        "image_id": "19853",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3344,
-        "image_name": "synpic19114.jpg",
-        "image_organ": "CHEST",
-        "answer": "pleural plaques",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the densities near/in the lung fields?",
-        "phrase_type": "frame",
-        "image_id": "19114",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3385,
-        "image_name": "synpic17145.jpg",
-        "image_organ": "CHEST",
-        "answer": "bilateral pleural effusion",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is abnormal in this image?",
-        "phrase_type": "frame",
-        "image_id": "17145",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3428,
-        "image_name": "synpic28277.jpg",
-        "image_organ": "ABD",
-        "answer": "horsehoe kidney",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is/are the organ near/in the (above the) aorta?",
-        "phrase_type": "frame",
-        "image_id": "28277",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3444,
-        "image_name": "synpic18250.jpg",
-        "image_organ": "CHEST",
-        "answer": "Increased opacity in the left retrocardiac region",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is abnormal in this image?",
-        "phrase_type": "frame",
-        "image_id": "18250",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3448,
-        "image_name": "synpic32081.jpg",
-        "image_organ": "CHEST",
-        "answer": "Right paratracheal mass lesion",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is abnormal in this image?",
-        "phrase_type": "frame",
-        "image_id": "32081",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3466,
-        "image_name": "synpic28987.jpg",
-        "image_organ": "CHEST",
-        "answer": "It is enlarged with prominence of the aortic knob",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is/are wrong with the aorta ?",
-        "phrase_type": "frame",
-        "image_id": "28987",
         "question_type": "What"
     },
     {
@@ -1392,18 +720,6 @@
         "question_type": "What"
     },
     {
-        "question_id": 1519,
-        "image_name": "synpic60254.jpg",
-        "image_organ": "HEAD",
-        "answer": "Oculomotor nerve (CN III) and Trigeminal nerves (CN V)",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What are the abnormal cranial nerves?",
-        "phrase_type": "frame",
-        "image_id": "60254",
-        "question_type": "What"
-    },
-    {
         "question_id": 1529,
         "image_name": "synpic60254.jpg",
         "image_organ": "HEAD",
@@ -1413,18 +729,6 @@
         "question": "What major artery of the brain may be affected by the lesion seen in the above image?",
         "phrase_type": "freeform",
         "image_id": "60254",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1590,
-        "image_name": "synpic27576.jpg",
-        "image_organ": "ABD",
-        "answer": "Kidneys",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the organ that contains multiple lesions?",
-        "phrase_type": "frame",
-        "image_id": "27576",
         "question_type": "What"
     },
     {
@@ -1440,18 +744,6 @@
         "question_type": "What"
     },
     {
-        "question_id": 1624,
-        "image_name": "synpic57317.jpg",
-        "image_organ": "HEAD",
-        "answer": "Hydrocephalus",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the condition in which the ventricles are enlarged as seen in this image?",
-        "phrase_type": "freeform",
-        "image_id": "57317",
-        "question_type": "What"
-    },
-    {
         "question_id": 2428,
         "image_name": "synpic19477.jpg",
         "image_organ": "CHEST",
@@ -1461,18 +753,6 @@
         "question": "What do the two small hyperintensities indicate?",
         "phrase_type": "freeform",
         "image_id": "19477",
-        "question_type": "What"
-    },
-    {
-        "question_id": 1792,
-        "image_name": "synpic34922.jpg",
-        "image_organ": "HEAD",
-        "answer": "Sulcal effacement",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What are the signs of cerebral edema?",
-        "phrase_type": "frame",
-        "image_id": "34922",
         "question_type": "What"
     },
     {
@@ -1536,18 +816,6 @@
         "question_type": "What"
     },
     {
-        "question_id": 2305,
-        "image_name": "synpic23648.jpg",
-        "image_organ": "ABD",
-        "answer": "Spleen",
-        "answer_type": "OPEN",
-        "question_type_origin": "PRES",
-        "question": "What is the enlarged organ?",
-        "phrase_type": "frame",
-        "image_id": "23648",
-        "question_type": "What"
-    },
-    {
         "question_id": 1651,
         "image_name": "synpic17738.jpg",
         "image_organ": "CHEST",
@@ -1572,18 +840,6 @@
         "question_type": "What"
     },
     {
-        "question_id": 3511,
-        "image_name": "synpic56841.jpg",
-        "image_organ": "HEAD",
-        "answer": "FLAIR",
-        "answer_type": "CLOSED",
-        "question_type_origin": "MODALITY",
-        "question": "What is/are the image weighting of the MRI?",
-        "phrase_type": "frame",
-        "image_id": "56841",
-        "question_type": "What"
-    },
-    {
         "question_id": 3040,
         "image_name": "synpic27198.jpg",
         "image_organ": "ABD",
@@ -1593,18 +849,6 @@
         "question": "What is the size and density of the lesion?",
         "phrase_type": "para",
         "image_id": "27198",
-        "question_type": "What"
-    },
-    {
-        "question_id": 3397,
-        "image_name": "synpic59536.jpg",
-        "image_organ": "HEAD",
-        "answer": "basal ganglia (caudate and putamen)",
-        "answer_type": "OPEN",
-        "question_type_origin": "ABN",
-        "question": "What is/are the brain structures affected  near/in the lesion at the right frontal brain area?",
-        "phrase_type": "frame",
-        "image_id": "59536",
         "question_type": "What"
     },
     {
@@ -1618,30 +862,6 @@
         "phrase_type": "para",
         "image_id": "51212",
         "question_type": "What"
-    },
-    {
-        "question_id": 665,
-        "image_name": "synpic13385.jpg",
-        "image_organ": "CHEST",
-        "answer": "Left",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the most infiltrates  located?",
-        "phrase_type": "frame",
-        "image_id": "13385",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 682,
-        "image_name": "synpic57520.jpg",
-        "image_organ": "HEAD",
-        "answer": "Left",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the lateral ventricle located?",
-        "phrase_type": "frame",
-        "image_id": "57520",
-        "question_type": "Where"
     },
     {
         "question_id": 1313,
@@ -1680,31 +900,7 @@
         "question_type": "Where"
     },
     {
-        "question_id": 1370,
-        "image_name": "synpic41119.jpg",
-        "image_organ": "ABD",
-        "answer": "Left",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the aorta located?",
-        "phrase_type": "frame",
-        "image_id": "41119",
-        "question_type": "Where"
-    },
-    {
         "question_id": 1372,
-        "image_name": "synpic22097.jpg",
-        "image_organ": "CHEST",
-        "answer": "Left",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the defect located?",
-        "phrase_type": "frame",
-        "image_id": "22097",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1374,
         "image_name": "synpic22097.jpg",
         "image_organ": "CHEST",
         "answer": "Left",
@@ -1721,18 +917,6 @@
         "image_organ": "CHEST",
         "answer": "Left",
         "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the trachea located?",
-        "phrase_type": "frame",
-        "image_id": "51774",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 3272,
-        "image_name": "synpic51774.jpg",
-        "image_organ": "CHEST",
-        "answer": "Left",
-        "answer_type": "CLOSED",
         "question_type_origin": "POS",
         "question": "Where is/are the trachea located?",
         "phrase_type": "frame",
@@ -1773,18 +957,6 @@
         "question": "Where is the abnormal mass located with respect to the lungs?",
         "phrase_type": "para",
         "image_id": "17738",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 3206,
-        "image_name": "synpic17664.jpg",
-        "image_organ": "CHEST",
-        "answer": "Right lung",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the most lung markings located?",
-        "phrase_type": "frame",
-        "image_id": "17664",
         "question_type": "Where"
     },
     {
@@ -1836,30 +1008,6 @@
         "question_type": "Where"
     },
     {
-        "question_id": 1786,
-        "image_name": "synpic59935.jpg",
-        "image_organ": "HEAD",
-        "answer": "Left cerebellum",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is the infarct located?",
-        "phrase_type": "frame",
-        "image_id": "59935",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 438,
-        "image_name": "synpic21734.jpg",
-        "image_organ": "ABD",
-        "answer": "Pancreas",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "21734",
-        "question_type": "Where"
-    },
-    {
         "question_id": 2368,
         "image_name": "synpic18319.jpg",
         "image_organ": "CHEST",
@@ -1869,42 +1017,6 @@
         "question": "Where is/are the nodules located?",
         "phrase_type": "frame",
         "image_id": "18319",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2380,
-        "image_name": "synpic51383.jpg",
-        "image_organ": "HEAD",
-        "answer": "Right temporal lobe",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the lesion located?",
-        "phrase_type": "frame",
-        "image_id": "51383",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 383,
-        "image_name": "synpic51709.jpg",
-        "image_organ": "HEAD",
-        "answer": "right parietal lobe",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "51709",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 484,
-        "image_name": "synpic23130.jpg",
-        "image_organ": "ABD",
-        "answer": "Right lobe of the liver",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the linear hypodensity located?",
-        "phrase_type": "frame",
-        "image_id": "23130",
         "question_type": "Where"
     },
     {
@@ -1920,42 +1032,6 @@
         "question_type": "Where"
     },
     {
-        "question_id": 502,
-        "image_name": "synpic18319.jpg",
-        "image_organ": "CHEST",
-        "answer": "Right superior cavoatrial junction",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the catheter tip located?",
-        "phrase_type": "frame",
-        "image_id": "18319",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 521,
-        "image_name": "synpic59356.jpg",
-        "image_organ": "HEAD",
-        "answer": "Suprasellar cistern",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "59356",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 722,
-        "image_name": "synpic31955.jpg",
-        "image_organ": "CHEST",
-        "answer": "Anterior mediastinum",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is the lesion located?",
-        "phrase_type": "para",
-        "image_id": "31955",
-        "question_type": "Where"
-    },
-    {
         "question_id": 1386,
         "image_name": "synpic54802.jpg",
         "image_organ": "HEAD",
@@ -1965,78 +1041,6 @@
         "question": "Where do you see acute infarcts?",
         "phrase_type": "para",
         "image_id": "54802",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1425,
-        "image_name": "synpic35191.jpg",
-        "image_organ": "HEAD",
-        "answer": "bilateral cerebellum",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the lesions located?",
-        "phrase_type": "frame",
-        "image_id": "35191",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1569,
-        "image_name": "synpic57317.jpg",
-        "image_organ": "HEAD",
-        "answer": "right lateral ventricle",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the large hematoma located?",
-        "phrase_type": "frame",
-        "image_id": "57317",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 3356,
-        "image_name": "synpic17848.jpg",
-        "image_organ": "CHEST",
-        "answer": "Bilateral lungs",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the nodules located?",
-        "phrase_type": "frame",
-        "image_id": "17848",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2811,
-        "image_name": "synpic59126.jpg",
-        "image_organ": "CHEST",
-        "answer": "Underneath the right hemidiaphragm",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is the gastric bubble located?",
-        "phrase_type": "frame",
-        "image_id": "59126",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2974,
-        "image_name": "synpic27198.jpg",
-        "image_organ": "ABD",
-        "answer": "right lobe of the liver",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where are the lesions located?",
-        "phrase_type": "frame",
-        "image_id": "27198",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 3070,
-        "image_name": "synpic29048.jpg",
-        "image_organ": "CHEST",
-        "answer": "retrocardiac",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is the abnormality located?",
-        "phrase_type": "frame",
-        "image_id": "29048",
         "question_type": "Where"
     },
     {
@@ -2052,90 +1056,6 @@
         "question_type": "Where"
     },
     {
-        "question_id": 3091,
-        "image_name": "synpic26697.jpg",
-        "image_organ": "ABD",
-        "answer": "adjacent to the appendix",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the free air located?",
-        "phrase_type": "frame",
-        "image_id": "26697",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 3126,
-        "image_name": "synpic42951.jpg",
-        "image_organ": "HEAD",
-        "answer": "right convexity",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the abnormality located?",
-        "phrase_type": "frame",
-        "image_id": "42951",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 3152,
-        "image_name": "synpic60543.jpg",
-        "image_organ": "HEAD",
-        "answer": "hyperintensity of the left basal ganglia",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the abnormality located?",
-        "phrase_type": "frame",
-        "image_id": "60543",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 3312,
-        "image_name": "synpic41325.jpg",
-        "image_organ": "HEAD",
-        "answer": "In the cortex and basal ganglia bilaterally",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the pathology located?",
-        "phrase_type": "frame",
-        "image_id": "41325",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 3376,
-        "image_name": "synpic17693.jpg",
-        "image_organ": "CHEST",
-        "answer": "Paratracheal area",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the lesions located?",
-        "phrase_type": "frame",
-        "image_id": "17693",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 3401,
-        "image_name": "synpic56422.jpg",
-        "image_organ": "HEAD",
-        "answer": "Cerebellum",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the multiple infarcts located?",
-        "phrase_type": "frame",
-        "image_id": "56422",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 369,
-        "image_name": "synpic33889.jpg",
-        "image_organ": "ABD",
-        "answer": "Left hepatic lobe",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "33889",
-        "question_type": "Where"
-    },
-    {
         "question_id": 433,
         "image_name": "synpic56799.jpg",
         "image_organ": "HEAD",
@@ -2145,54 +1065,6 @@
         "question": "Where is the abnormality located?",
         "phrase_type": "freeform",
         "image_id": "56799",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 644,
-        "image_name": "synpic39532.jpg",
-        "image_organ": "CHEST",
-        "answer": "Right lower lobe",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the lesion located?",
-        "phrase_type": "frame",
-        "image_id": "39532",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 688,
-        "image_name": "synpic21604.jpg",
-        "image_organ": "ABD",
-        "answer": "Right lobe",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the lesion located?",
-        "phrase_type": "frame",
-        "image_id": "21604",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1005,
-        "image_name": "synpic24424.jpg",
-        "image_organ": "ABD",
-        "answer": "anterior to the transverse colon",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "24424",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1067,
-        "image_name": "synpic43433.jpg",
-        "image_organ": "ABD",
-        "answer": "cecum",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "43433",
         "question_type": "Where"
     },
     {
@@ -2208,102 +1080,6 @@
         "question_type": "Where"
     },
     {
-        "question_id": 1277,
-        "image_name": "synpic54004.jpg",
-        "image_organ": "HEAD",
-        "answer": "Medial rectus",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the enhanced muscles on the left located?",
-        "phrase_type": "frame",
-        "image_id": "54004",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1324,
-        "image_name": "synpic54004.jpg",
-        "image_organ": "HEAD",
-        "answer": "Medial and lateral rectus",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the enhanced muscles on the right located?",
-        "phrase_type": "frame",
-        "image_id": "54004",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1338,
-        "image_name": "synpic53097.jpg",
-        "image_organ": "HEAD",
-        "answer": "Pineal gland",
-        "answer_type": "OPEN",
-        "question_type_origin": "SIZE",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "53097",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1347,
-        "image_name": "synpic26248.jpg",
-        "image_organ": "CHEST",
-        "answer": "Cardiac region",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the air fluid level located?",
-        "phrase_type": "frame",
-        "image_id": "26248",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1383,
-        "image_name": "synpic45634.jpg",
-        "image_organ": "HEAD",
-        "answer": "Right cerebellum",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the abnormality located?",
-        "phrase_type": "frame",
-        "image_id": "45634",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1391,
-        "image_name": "synpic57813.jpg",
-        "image_organ": "HEAD",
-        "answer": "Right Cerebellum",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the infarcts located?",
-        "phrase_type": "frame",
-        "image_id": "57813",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1433,
-        "image_name": "synpic49862.jpg",
-        "image_organ": "HEAD",
-        "answer": "Left Parietal lobe",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the lesion located?",
-        "phrase_type": "frame",
-        "image_id": "49862",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1465,
-        "image_name": "synpic37605.jpg",
-        "image_organ": "HEAD",
-        "answer": "Right frontal lobe",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the brain lesion  located?",
-        "phrase_type": "frame",
-        "image_id": "37605",
-        "question_type": "Where"
-    },
-    {
         "question_id": 1478,
         "image_name": "synpic32970.jpg",
         "image_organ": "CHEST",
@@ -2313,18 +1089,6 @@
         "question": "Where is the lesion located?",
         "phrase_type": "freeform",
         "image_id": "32970",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1491,
-        "image_name": "synpic46062.jpg",
-        "image_organ": "HEAD",
-        "answer": "sella and suprasellar cistern",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "46062",
         "question_type": "Where"
     },
     {
@@ -2349,234 +1113,6 @@
         "question": "Where in the cortex are the lesions present?",
         "phrase_type": "freeform",
         "image_id": "56116",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1818,
-        "image_name": "synpic46764.jpg",
-        "image_organ": "HEAD",
-        "answer": "Left occipital lobe",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is the lesion located?",
-        "phrase_type": "frame",
-        "image_id": "46764",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1959,
-        "image_name": "synpic48091.jpg",
-        "image_organ": "HEAD",
-        "answer": "Left temporal horn",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "48091",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 1981,
-        "image_name": "synpic32081.jpg",
-        "image_organ": "CHEST",
-        "answer": "Right side of the trachea",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the abnormality located?",
-        "phrase_type": "frame",
-        "image_id": "32081",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2000,
-        "image_name": "synpic45364.jpg",
-        "image_organ": "ABD",
-        "answer": "Abdomen and pelvis",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the lesion located?",
-        "phrase_type": "frame",
-        "image_id": "45364",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2021,
-        "image_name": "synpic19232.jpg",
-        "image_organ": "CHEST",
-        "answer": "Retrocardiac",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the lesion located?",
-        "phrase_type": "frame",
-        "image_id": "19232",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2050,
-        "image_name": "synpic47020.jpg",
-        "image_organ": "HEAD",
-        "answer": "Pineal region",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "47020",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2059,
-        "image_name": "synpic55583.jpg",
-        "image_organ": "HEAD",
-        "answer": "Bilateral frontal lobes",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the lesions located?",
-        "phrase_type": "frame",
-        "image_id": "55583",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2065,
-        "image_name": "synpic24878.jpg",
-        "image_organ": "ABD",
-        "answer": "Right colon",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the abnormality located?",
-        "phrase_type": "frame",
-        "image_id": "24878",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2106,
-        "image_name": "synpic40426.jpg",
-        "image_organ": "ABD",
-        "answer": "Left rectus abdominus",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "40426",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2125,
-        "image_name": "synpic54391.jpg",
-        "image_organ": "HEAD",
-        "answer": "bilateral frontal lobes and body of corpus callosum",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the hyperintensities  located?",
-        "phrase_type": "frame",
-        "image_id": "54391",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2142,
-        "image_name": "synpic53867.jpg",
-        "image_organ": "HEAD",
-        "answer": "suprasellar",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "53867",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2216,
-        "image_name": "synpic31757.jpg",
-        "image_organ": "ABD",
-        "answer": "right kidney",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the mass located?",
-        "phrase_type": "frame",
-        "image_id": "31757",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2277,
-        "image_name": "synpic28718.jpg",
-        "image_organ": "ABD",
-        "answer": "descending colon",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the abscess located?",
-        "phrase_type": "frame",
-        "image_id": "28718",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2281,
-        "image_name": "synpic56344.jpg",
-        "image_organ": "HEAD",
-        "answer": "thalami, left occipital lobe, brainstem and left cerebellum",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the hyperlucencies  located?",
-        "phrase_type": "frame",
-        "image_id": "56344",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2816,
-        "image_name": "synpic9872.jpg",
-        "image_organ": "HEAD",
-        "answer": "Posterior fossa",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is the mass located?",
-        "phrase_type": "frame",
-        "image_id": "9872",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2823,
-        "image_name": "synpic100228.jpg",
-        "image_organ": "CHEST",
-        "answer": "Stomach",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where are the three circular opacities located?",
-        "phrase_type": "freeform",
-        "image_id": "100228",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 2844,
-        "image_name": "synpic41667.jpg",
-        "image_organ": "CHEST",
-        "answer": "Right Subclavian Vein",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the central venous catheter located?",
-        "phrase_type": "frame",
-        "image_id": "41667",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 3118,
-        "image_name": "synpic58547.jpg",
-        "image_organ": "HEAD",
-        "answer": "cerebrum and lateral ventricles",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where are the lesions located?",
-        "phrase_type": "frame",
-        "image_id": "58547",
-        "question_type": "Where"
-    },
-    {
-        "question_id": 3489,
-        "image_name": "synpic27142.jpg",
-        "image_organ": "HEAD",
-        "answer": "Cortical ribbon of right occipital lobe with extension into right posterior temporal lobe",
-        "answer_type": "OPEN",
-        "question_type_origin": "POS",
-        "question": "Where is/are the hyperintensitites located?",
-        "phrase_type": "frame",
-        "image_id": "27142",
         "question_type": "Where"
     },
     {
@@ -3252,18 +1788,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 58,
-        "image_name": "synpic19605.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the spleen normal size?",
-        "phrase_type": "frame",
-        "image_id": "19605",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 59,
         "image_name": "synpic39086.jpg",
         "image_organ": "ABD",
@@ -3300,18 +1824,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 62,
-        "image_name": "synpic39086.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there air fluid levels in the patient's small bowel?",
-        "phrase_type": "frame",
-        "image_id": "39086",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 63,
         "image_name": "synpic55245.jpg",
         "image_organ": "HEAD",
@@ -3320,18 +1832,6 @@
         "question_type_origin": "POS",
         "question": "Is/Are the mass located near/in the mid brain?",
         "phrase_type": "para",
-        "image_id": "55245",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 64,
-        "image_name": "synpic55245.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "POS",
-        "question": "Is/Are the mass located near/in the mid brain?",
-        "phrase_type": "frame",
         "image_id": "55245",
         "question_type": "yes_no"
     },
@@ -3368,18 +1868,6 @@
         "question_type_origin": "PRES",
         "question": "Is the mass pushing on the midbrain structures?",
         "phrase_type": "para",
-        "image_id": "55245",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 68,
-        "image_name": "synpic55245.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is there mass compression in the patient's midbrain?",
-        "phrase_type": "frame",
         "image_id": "55245",
         "question_type": "yes_no"
     },
@@ -3516,18 +2004,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 96,
-        "image_name": "synpic39088.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there air fluid levels in the patient's bowel?",
-        "phrase_type": "frame",
-        "image_id": "39088",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 97,
         "image_name": "synpic55245.jpg",
         "image_organ": "HEAD",
@@ -3560,18 +2036,6 @@
         "question_type_origin": "PRES",
         "question": "Is there evidence of midlight shift of structures on this MRI?",
         "phrase_type": "freeform",
-        "image_id": "55245",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 100,
-        "image_name": "synpic55245.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there midline shift?",
-        "phrase_type": "frame",
         "image_id": "55245",
         "question_type": "yes_no"
     },
@@ -3696,30 +2160,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 115,
-        "image_name": "synpic16174.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there tortuosity in the patient's aorta?",
-        "phrase_type": "frame",
-        "image_id": "16174",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 116,
-        "image_name": "synpic16174.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is the descending aortic silhouette of normal size?",
-        "phrase_type": "para",
-        "image_id": "16174",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 117,
         "image_name": "synpic34947.jpg",
         "image_organ": "HEAD",
@@ -3828,18 +2268,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 128,
-        "image_name": "synpic26925.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there vertebral/basilar artery?",
-        "phrase_type": "frame",
-        "image_id": "26925",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 129,
         "image_name": "synpic39757.jpg",
         "image_organ": "HEAD",
@@ -3872,18 +2300,6 @@
         "question_type_origin": "PRES",
         "question": "Is there no definitive border between the grey matter and white matter in the right temporal lobe?",
         "phrase_type": "para",
-        "image_id": "39757",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 132,
-        "image_name": "synpic39757.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there blurring of the grey-white matter in the patient's right temporal lobe?",
-        "phrase_type": "frame",
         "image_id": "39757",
         "question_type": "yes_no"
     },
@@ -3960,18 +2376,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 143,
-        "image_name": "synpic19605.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are the liver parenchyma homogenous??",
-        "phrase_type": "frame",
-        "image_id": "19605",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 144,
         "image_name": "synpic19605.jpg",
         "image_organ": "ABD",
@@ -3997,18 +2401,6 @@
     },
     {
         "question_id": 163,
-        "image_name": "synpic16174.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the heart size normal?",
-        "phrase_type": "frame",
-        "image_id": "16174",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 165,
         "image_name": "synpic16174.jpg",
         "image_organ": "CHEST",
         "answer": "Yes",
@@ -4056,18 +2448,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 169,
-        "image_name": "synpic39757.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there calcifications in the patient's cerebral arteries?",
-        "phrase_type": "frame",
-        "image_id": "39757",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 170,
         "image_name": "synpic52767.jpg",
         "image_organ": "CHEST",
@@ -4100,18 +2480,6 @@
         "question_type_origin": "PRES",
         "question": "Is a pneumothorax present near the right lung field?",
         "phrase_type": "para",
-        "image_id": "52767",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 173,
-        "image_name": "synpic52767.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there a pneumothorax in the patient's right lung?",
-        "phrase_type": "frame",
         "image_id": "52767",
         "question_type": "yes_no"
     },
@@ -4152,31 +2520,7 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 177,
-        "image_name": "synpic22286.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "COLOR",
-        "question": "Is/Are the superior mesenteric arteries hyperatenuated?",
-        "phrase_type": "frame",
-        "image_id": "22286",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 179,
-        "image_name": "synpic21776.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the heart narrowed?",
-        "phrase_type": "frame",
-        "image_id": "21776",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 181,
         "image_name": "synpic21776.jpg",
         "image_organ": "CHEST",
         "answer": "Yes",
@@ -4260,18 +2604,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 204,
-        "image_name": "synpic34515.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there stool in the patient's colon?",
-        "phrase_type": "frame",
-        "image_id": "34515",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 205,
         "image_name": "synpic55245.jpg",
         "image_organ": "HEAD",
@@ -4304,18 +2636,6 @@
         "question_type_origin": "PRES",
         "question": "Is the left and right MCA present?",
         "phrase_type": "para",
-        "image_id": "55245",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 208,
-        "image_name": "synpic55245.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there middle cerebral arteries?",
-        "phrase_type": "frame",
         "image_id": "55245",
         "question_type": "yes_no"
     },
@@ -4368,18 +2688,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 217,
-        "image_name": "synpic40272.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there blunting in the patient's left costophrenic angle?",
-        "phrase_type": "frame",
-        "image_id": "40272",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 218,
         "image_name": "synpic50962.jpg",
         "image_organ": "HEAD",
@@ -4416,31 +2724,7 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 221,
-        "image_name": "synpic50962.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there midbrain structures?",
-        "phrase_type": "frame",
-        "image_id": "50962",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 223,
-        "image_name": "synpic33422.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there pneumothorax in the patient's left lung field?",
-        "phrase_type": "frame",
-        "image_id": "33422",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 225,
         "image_name": "synpic33422.jpg",
         "image_organ": "CHEST",
         "answer": "Yes",
@@ -4488,18 +2772,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 229,
-        "image_name": "synpic22967.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "COUNT",
-        "question": "Are there >5 of lymph nodes near the stomach?",
-        "phrase_type": "frame",
-        "image_id": "22967",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 230,
         "image_name": "synpic22286.jpg",
         "image_organ": "ABD",
@@ -4536,18 +2808,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 233,
-        "image_name": "synpic22286.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the gallbladder enlarged?",
-        "phrase_type": "frame",
-        "image_id": "22286",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 234,
         "image_name": "synpic39086.jpg",
         "image_organ": "ABD",
@@ -4561,18 +2821,6 @@
     },
     {
         "question_id": 240,
-        "image_name": "synpic25534.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the right renal pelvis enlarged?",
-        "phrase_type": "frame",
-        "image_id": "25534",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 242,
         "image_name": "synpic25534.jpg",
         "image_organ": "ABD",
         "answer": "Yes",
@@ -4620,18 +2868,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 246,
-        "image_name": "synpic39086.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is there pneumonperitoneum in the small bowel?",
-        "phrase_type": "frame",
-        "image_id": "39086",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 247,
         "image_name": "synpic39757.jpg",
         "image_organ": "HEAD",
@@ -4664,18 +2900,6 @@
         "question_type_origin": "PRES",
         "question": "Is there evidence of cytotoxic edema in the right temporal lobe?",
         "phrase_type": "freeform",
-        "image_id": "39757",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 250,
-        "image_name": "synpic39757.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there cytotoxic edema in the patient's right temporal lobe?",
-        "phrase_type": "frame",
         "image_id": "39757",
         "question_type": "yes_no"
     },
@@ -4716,18 +2940,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 254,
-        "image_name": "synpic26925.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ATTRIB",
-        "question": "Is/Are the mass well-defined? -yes/no",
-        "phrase_type": "frame",
-        "image_id": "26925",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 255,
         "image_name": "synpic34713.jpg",
         "image_organ": "ABD",
@@ -4760,18 +2972,6 @@
         "question_type_origin": "PRES",
         "question": "Was the patient given oral contrast?",
         "phrase_type": "para",
-        "image_id": "34713",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 258,
-        "image_name": "synpic34713.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there contrast in the patient's colon?",
-        "phrase_type": "frame",
         "image_id": "34713",
         "question_type": "yes_no"
     },
@@ -4860,18 +3060,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 266,
-        "image_name": "synpic19605.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there visualization in the patient's celiac trunk?",
-        "phrase_type": "frame",
-        "image_id": "19605",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 267,
         "image_name": "synpic19605.jpg",
         "image_organ": "ABD",
@@ -4880,18 +3068,6 @@
         "question_type_origin": "PRES",
         "question": "Is the celiac trunk open?",
         "phrase_type": "para",
-        "image_id": "19605",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 268,
-        "image_name": "synpic19605.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there patency in the patient's celiac trunk?",
-        "phrase_type": "frame",
         "image_id": "19605",
         "question_type": "yes_no"
     },
@@ -4921,18 +3097,6 @@
     },
     {
         "question_id": 276,
-        "image_name": "synpic40272.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "COLOR",
-        "question": "Is/Are the left lung radioopaque?",
-        "phrase_type": "frame",
-        "image_id": "40272",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 278,
         "image_name": "synpic40272.jpg",
         "image_organ": "CHEST",
         "answer": "Yes",
@@ -5040,18 +3204,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 291,
-        "image_name": "synpic42245.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there no blunting in the patient's costophrenic angles?",
-        "phrase_type": "frame",
-        "image_id": "42245",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 292,
         "image_name": "synpic21776.jpg",
         "image_organ": "CHEST",
@@ -5084,18 +3236,6 @@
         "question_type_origin": "ABN",
         "question": "Are the lower lung fields normal?",
         "phrase_type": "freeform",
-        "image_id": "31400",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 314,
-        "image_name": "synpic31400.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is/Are there abnormalities in the patient's lower lung?",
-        "phrase_type": "frame",
         "image_id": "31400",
         "question_type": "yes_no"
     },
@@ -5136,18 +3276,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 318,
-        "image_name": "synpic21734.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are the mass located? -yes/no",
-        "phrase_type": "frame",
-        "image_id": "21734",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 324,
         "image_name": "synpic45162.jpg",
         "image_organ": "ABD",
@@ -5184,18 +3312,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 327,
-        "image_name": "synpic45162.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there gallstones?",
-        "phrase_type": "frame",
-        "image_id": "45162",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 328,
         "image_name": "synpic32933.jpg",
         "image_organ": "CHEST",
@@ -5204,42 +3320,6 @@
         "question_type_origin": "ABN",
         "question": "Is the left hemidiaphragm normal?",
         "phrase_type": "para",
-        "image_id": "32933",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 329,
-        "image_name": "synpic32933.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image normal?",
-        "phrase_type": "frame",
-        "image_id": "32933",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 330,
-        "image_name": "synpic32933.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is the left hemidiaphragm normal?",
-        "phrase_type": "freeform",
-        "image_id": "32933",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 331,
-        "image_name": "synpic32933.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image normal?",
-        "phrase_type": "frame",
         "image_id": "32933",
         "question_type": "yes_no"
     },
@@ -5264,18 +3344,6 @@
         "question_type_origin": "ABN",
         "question": "Are there abnormal findings on this image?",
         "phrase_type": "para",
-        "image_id": "57368",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 337,
-        "image_name": "synpic57368.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is/Are the brain normal?",
-        "phrase_type": "frame",
         "image_id": "57368",
         "question_type": "yes_no"
     },
@@ -5340,18 +3408,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 349,
-        "image_name": "synpic21734.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are the pancreatic mass calcified? -yes/no",
-        "phrase_type": "frame",
-        "image_id": "21734",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 385,
         "image_name": "synpic59356.jpg",
         "image_organ": "HEAD",
@@ -5384,18 +3440,6 @@
         "question_type_origin": "PRES",
         "question": "Is there a mass?",
         "phrase_type": "freeform",
-        "image_id": "59356",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 388,
-        "image_name": "synpic59356.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there a mass?",
-        "phrase_type": "frame",
         "image_id": "59356",
         "question_type": "yes_no"
     },
@@ -5508,18 +3552,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 467,
-        "image_name": "synpic51709.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "COLOR",
-        "question": "Is/Are the lesion enhanced? -yes/no",
-        "phrase_type": "frame",
-        "image_id": "51709",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 468,
         "image_name": "synpic29219.jpg",
         "image_organ": "ABD",
@@ -5580,42 +3612,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 479,
-        "image_name": "synpic29219.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "COUNT",
-        "question": "Are there two kidneys? ",
-        "phrase_type": "frame",
-        "image_id": "29219",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 486,
-        "image_name": "synpic29219.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image normal?",
-        "phrase_type": "frame",
-        "image_id": "29219",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 488,
-        "image_name": "synpic29219.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image normal?",
-        "phrase_type": "frame",
-        "image_id": "29219",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 504,
         "image_name": "synpic59356.jpg",
         "image_organ": "HEAD",
@@ -5648,18 +3644,6 @@
         "question_type_origin": "PRES",
         "question": "Is there mass effect?",
         "phrase_type": "freeform",
-        "image_id": "59356",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 507,
-        "image_name": "synpic59356.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there mass effect?",
-        "phrase_type": "frame",
         "image_id": "59356",
         "question_type": "yes_no"
     },
@@ -6084,18 +4068,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 827,
-        "image_name": "synpic33226.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the heart size normal?",
-        "phrase_type": "frame",
-        "image_id": "33226",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 836,
         "image_name": "synpic16810.jpg",
         "image_organ": "CHEST",
@@ -6192,31 +4164,7 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 909,
-        "image_name": "synpic30215.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is/Are the kidneys normal?",
-        "phrase_type": "frame",
-        "image_id": "30215",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 911,
-        "image_name": "synpic57935.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there lateral ventricles?",
-        "phrase_type": "frame",
-        "image_id": "57935",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 913,
         "image_name": "synpic57935.jpg",
         "image_organ": "HEAD",
         "answer": "Yes",
@@ -6260,18 +4208,6 @@
         "question_type_origin": "PRES",
         "question": "Is there a midline shift?",
         "phrase_type": "freeform",
-        "image_id": "46943",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 917,
-        "image_name": "synpic46943.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there a midline shift?",
-        "phrase_type": "frame",
         "image_id": "46943",
         "question_type": "yes_no"
     },
@@ -6336,31 +4272,7 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 982,
-        "image_name": "synpic32962.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there hylar lymphadenopathy?",
-        "phrase_type": "frame",
-        "image_id": "32962",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 984,
-        "image_name": "synpic32962.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are there a widened mediastinum?",
-        "phrase_type": "frame",
-        "image_id": "32962",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 986,
         "image_name": "synpic32962.jpg",
         "image_organ": "CHEST",
         "answer": "Yes",
@@ -6408,18 +4320,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 992,
-        "image_name": "synpic18651.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the heart enlarged?",
-        "phrase_type": "frame",
-        "image_id": "18651",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 993,
         "image_name": "synpic46976.jpg",
         "image_organ": "CHEST",
@@ -6452,18 +4352,6 @@
         "question_type_origin": "SIZE",
         "question": "Is there cardiomegaly?",
         "phrase_type": "para",
-        "image_id": "46976",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 996,
-        "image_name": "synpic46976.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the heart enlarged?",
-        "phrase_type": "frame",
         "image_id": "46976",
         "question_type": "yes_no"
     },
@@ -6516,18 +4404,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1001,
-        "image_name": "synpic51926.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there thickening in the patient's gastric wall?",
-        "phrase_type": "frame",
-        "image_id": "51926",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1006,
         "image_name": "synpic51383.jpg",
         "image_organ": "HEAD",
@@ -6541,18 +4417,6 @@
     },
     {
         "question_id": 1008,
-        "image_name": "synpic46539.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there a pleural effusion?",
-        "phrase_type": "frame",
-        "image_id": "46539",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1010,
         "image_name": "synpic46539.jpg",
         "image_organ": "CHEST",
         "answer": "Yes",
@@ -6600,18 +4464,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1018,
-        "image_name": "synpic51872.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there a lung mass?",
-        "phrase_type": "frame",
-        "image_id": "51872",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1019,
         "image_name": "synpic43433.jpg",
         "image_organ": "ABD",
@@ -6644,18 +4496,6 @@
         "question_type_origin": "PRES",
         "question": "Is the bowel obstructed?",
         "phrase_type": "para",
-        "image_id": "43433",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1022,
-        "image_name": "synpic43433.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there obstruction in the patient's bowel?",
-        "phrase_type": "frame",
         "image_id": "43433",
         "question_type": "yes_no"
     },
@@ -6696,18 +4536,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1034,
-        "image_name": "synpic24424.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there thickening in the patient's peritoneum?",
-        "phrase_type": "frame",
-        "image_id": "24424",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1036,
         "image_name": "synpic40596.jpg",
         "image_organ": "ABD",
@@ -6744,31 +4572,7 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1039,
-        "image_name": "synpic40596.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are the mass located near/in the liver?",
-        "phrase_type": "frame",
-        "image_id": "40596",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1047,
-        "image_name": "synpic31259.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there a mass?",
-        "phrase_type": "frame",
-        "image_id": "31259",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1049,
         "image_name": "synpic31259.jpg",
         "image_organ": "CHEST",
         "answer": "Yes",
@@ -6828,18 +4632,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1059,
-        "image_name": "synpic56388.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ATTRIB, PRES",
-        "question": "Is/Are there blunted sulci?",
-        "phrase_type": "frame",
-        "image_id": "56388",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1060,
         "image_name": "synpic27597.jpg",
         "image_organ": "ABD",
@@ -6876,18 +4668,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1063,
-        "image_name": "synpic27597.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ATTRIB",
-        "question": "Is/Are the mass cystic? -yes/no",
-        "phrase_type": "frame",
-        "image_id": "27597",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1076,
         "image_name": "synpic23989.jpg",
         "image_organ": "CHEST",
@@ -6913,18 +4693,6 @@
     },
     {
         "question_id": 1081,
-        "image_name": "synpic56388.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there edema in the patient's brain?",
-        "phrase_type": "frame",
-        "image_id": "56388",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1083,
         "image_name": "synpic56388.jpg",
         "image_organ": "HEAD",
         "answer": "Yes",
@@ -6984,18 +4752,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1090,
-        "image_name": "synpic40596.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ATTRIB",
-        "question": "Is/Are the mass cystic? ",
-        "phrase_type": "frame",
-        "image_id": "40596",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1091,
         "image_name": "synpic27597.jpg",
         "image_organ": "ABD",
@@ -7028,18 +4784,6 @@
         "question_type_origin": "PRES",
         "question": "Is there calcification",
         "phrase_type": "freeform",
-        "image_id": "27597",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1094,
-        "image_name": "synpic27597.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there calcification?",
-        "phrase_type": "frame",
         "image_id": "27597",
         "question_type": "yes_no"
     },
@@ -7080,18 +4824,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1098,
-        "image_name": "synpic55464.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are there a widened mediastinum?",
-        "phrase_type": "frame",
-        "image_id": "55464",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1100,
         "image_name": "synpic21700.jpg",
         "image_organ": "ABD",
@@ -7128,18 +4860,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1103,
-        "image_name": "synpic21700.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there fullness in the patient's stomach?",
-        "phrase_type": "frame",
-        "image_id": "21700",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1112,
         "image_name": "synpic40596.jpg",
         "image_organ": "ABD",
@@ -7172,18 +4892,6 @@
         "question_type_origin": "SIZE",
         "question": "Is there hydronephrosis?",
         "phrase_type": "para",
-        "image_id": "40596",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1115,
-        "image_name": "synpic40596.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the kidney dilated?",
-        "phrase_type": "frame",
         "image_id": "40596",
         "question_type": "yes_no"
     },
@@ -7248,18 +4956,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1123,
-        "image_name": "synpic43433.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are there dilation in the patient's bowel?",
-        "phrase_type": "frame",
-        "image_id": "43433",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1128,
         "image_name": "synpic27597.jpg",
         "image_organ": "ABD",
@@ -7292,18 +4988,6 @@
         "question_type_origin": "PRES",
         "question": "Is there a mass demonstrated?",
         "phrase_type": "freeform",
-        "image_id": "27597",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1131,
-        "image_name": "synpic27597.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there a mass?",
-        "phrase_type": "frame",
         "image_id": "27597",
         "question_type": "yes_no"
     },
@@ -7344,18 +5028,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1136,
-        "image_name": "synpic32962.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there interstitial process in the patient's lungs?",
-        "phrase_type": "frame",
-        "image_id": "32962",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1137,
         "image_name": "synpic41325.jpg",
         "image_organ": "HEAD",
@@ -7364,18 +5036,6 @@
         "question_type_origin": "ABN, POS",
         "question": "Is the caudate nucleus involved?",
         "phrase_type": "freeform",
-        "image_id": "41325",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1138,
-        "image_name": "synpic41325.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN, POS",
-        "question": "Is the caudate nucleus involved?",
-        "phrase_type": "frame",
         "image_id": "41325",
         "question_type": "yes_no"
     },
@@ -7464,18 +5124,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1148,
-        "image_name": "synpic32108.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is/Are the gallbladder normal?",
-        "phrase_type": "frame",
-        "image_id": "32108",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1161,
         "image_name": "synpic21700.jpg",
         "image_organ": "ABD",
@@ -7508,18 +5156,6 @@
         "question_type_origin": "PRES",
         "question": "Is there inflammation?",
         "phrase_type": "freeform",
-        "image_id": "21700",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1164,
-        "image_name": "synpic21700.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there inflammation?",
-        "phrase_type": "frame",
         "image_id": "21700",
         "question_type": "yes_no"
     },
@@ -7584,18 +5220,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1170,
-        "image_name": "synpic56388.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there hemorrhage?",
-        "phrase_type": "frame",
-        "image_id": "56388",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1181,
         "image_name": "synpic51872.jpg",
         "image_organ": "CHEST",
@@ -7628,18 +5252,6 @@
         "question_type_origin": "PRES",
         "question": "Is there a cavitary lesion?",
         "phrase_type": "freeform",
-        "image_id": "51872",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1184,
-        "image_name": "synpic51872.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there a cavitary lesion?",
-        "phrase_type": "frame",
         "image_id": "51872",
         "question_type": "yes_no"
     },
@@ -7896,18 +5508,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1301,
-        "image_name": "synpic16407.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the pulmonary arteries enlarged?",
-        "phrase_type": "frame",
-        "image_id": "16407",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1302,
         "image_name": "synpic35191.jpg",
         "image_organ": "HEAD",
@@ -7921,18 +5521,6 @@
     },
     {
         "question_id": 1308,
-        "image_name": "synpic53033.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ATTRIB",
-        "question": "Is/Are the lesion wedge-shaped? -yes/no",
-        "phrase_type": "frame",
-        "image_id": "53033",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1310,
         "image_name": "synpic53033.jpg",
         "image_organ": "HEAD",
         "answer": "Yes",
@@ -7992,18 +5580,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1329,
-        "image_name": "synpic49862.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ATTRIB",
-        "question": "Is/Are the lesion ring enhancing? -yes/no",
-        "phrase_type": "frame",
-        "image_id": "49862",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1340,
         "image_name": "synpic16407.jpg",
         "image_organ": "CHEST",
@@ -8036,18 +5612,6 @@
         "question_type_origin": "PRES",
         "question": "Do the lungs appear hyperinflated?",
         "phrase_type": "para",
-        "image_id": "16407",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1343,
-        "image_name": "synpic16407.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are the lungs hyperinflated?",
-        "phrase_type": "frame",
         "image_id": "16407",
         "question_type": "yes_no"
     },
@@ -8088,18 +5652,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1355,
-        "image_name": "synpic45914.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there dependent layering in the occipital horns of the lateral ventricles??",
-        "phrase_type": "frame",
-        "image_id": "45914",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1363,
         "image_name": "synpic54004.jpg",
         "image_organ": "HEAD",
@@ -8136,31 +5688,7 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1366,
-        "image_name": "synpic54004.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the enhanced muscles enlarged? -yes/no",
-        "phrase_type": "frame",
-        "image_id": "54004",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1376,
-        "image_name": "synpic53033.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there an acute infarction in the patient's brain?",
-        "phrase_type": "frame",
-        "image_id": "53033",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1378,
         "image_name": "synpic53033.jpg",
         "image_organ": "HEAD",
         "answer": "Yes",
@@ -8232,18 +5760,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1429,
-        "image_name": "synpic22097.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there fluid in the patient's left lung?",
-        "phrase_type": "frame",
-        "image_id": "22097",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1469,
         "image_name": "synpic60254.jpg",
         "image_organ": "HEAD",
@@ -8292,18 +5808,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1511,
-        "image_name": "synpic17153.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there edema ?",
-        "phrase_type": "frame",
-        "image_id": "17153",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1520,
         "image_name": "synpic57317.jpg",
         "image_organ": "HEAD",
@@ -8348,18 +5852,6 @@
         "question_type_origin": "PRES",
         "question": "Are the walls of the colon thickened?",
         "phrase_type": "freeform",
-        "image_id": "24248",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1524,
-        "image_name": "synpic24248.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is there colon thickening?",
-        "phrase_type": "frame",
         "image_id": "24248",
         "question_type": "yes_no"
     },
@@ -8448,18 +5940,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1577,
-        "image_name": "synpic17153.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there midline shift present?",
-        "phrase_type": "frame",
-        "image_id": "17153",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1597,
         "image_name": "synpic51426.jpg",
         "image_organ": "HEAD",
@@ -8492,18 +5972,6 @@
         "question_type_origin": "PRES",
         "question": "Is there midline shift in this image?",
         "phrase_type": "freeform",
-        "image_id": "51426",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1600,
-        "image_name": "synpic51426.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is there midline shift?",
-        "phrase_type": "frame",
         "image_id": "51426",
         "question_type": "yes_no"
     },
@@ -8556,18 +6024,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1649,
-        "image_name": "synpic24248.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there fat stranding  in the patient's pericolonic region?",
-        "phrase_type": "frame",
-        "image_id": "24248",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1650,
         "image_name": "synpic51426.jpg",
         "image_organ": "HEAD",
@@ -8589,30 +6045,6 @@
         "question": "Are the ventricles enlarged?",
         "phrase_type": "frame",
         "image_id": "38069",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1689,
-        "image_name": "synpic38069.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Are the ventricles enlarged?",
-        "phrase_type": "frame",
-        "image_id": "38069",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1739,
-        "image_name": "synpic45610.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are the trachea normal?",
-        "phrase_type": "frame",
-        "image_id": "45610",
         "question_type": "yes_no"
     },
     {
@@ -8700,18 +6132,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1883,
-        "image_name": "synpic24350.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is the trachea midline?",
-        "phrase_type": "frame",
-        "image_id": "24350",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1944,
         "image_name": "synpic55583.jpg",
         "image_organ": "HEAD",
@@ -8768,18 +6188,6 @@
         "question_type_origin": "ATTRIB",
         "question": "Is the mass varied?",
         "phrase_type": "para",
-        "image_id": "45364",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1963,
-        "image_name": "synpic45364.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ATTRIB",
-        "question": "Is/Are the mass heterogeneous?",
-        "phrase_type": "frame",
         "image_id": "45364",
         "question_type": "yes_no"
     },
@@ -8868,18 +6276,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1987,
-        "image_name": "synpic51212.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there fluid accumulation in the patient's brain?",
-        "phrase_type": "frame",
-        "image_id": "51212",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1988,
         "image_name": "synpic24878.jpg",
         "image_organ": "ABD",
@@ -8916,18 +6312,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1991,
-        "image_name": "synpic24878.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image abnormal?",
-        "phrase_type": "frame",
-        "image_id": "24878",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2009,
         "image_name": "synpic18250.jpg",
         "image_organ": "CHEST",
@@ -8960,18 +6344,6 @@
         "question_type_origin": "PRES",
         "question": "Is there increased airway wall thickening of the bilateral bases?",
         "phrase_type": "freeform",
-        "image_id": "18250",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2012,
-        "image_name": "synpic18250.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there thickening in the patient's airway walls?",
-        "phrase_type": "frame",
         "image_id": "18250",
         "question_type": "yes_no"
     },
@@ -9024,18 +6396,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2027,
-        "image_name": "synpic18250.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image abnormal?",
-        "phrase_type": "frame",
-        "image_id": "18250",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2028,
         "image_name": "synpic32081.jpg",
         "image_organ": "CHEST",
@@ -9068,18 +6428,6 @@
         "question_type_origin": "ABN",
         "question": "Is there an abnormality?",
         "phrase_type": "freeform",
-        "image_id": "32081",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2031,
-        "image_name": "synpic32081.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image normal?",
-        "phrase_type": "frame",
         "image_id": "32081",
         "question_type": "yes_no"
     },
@@ -9168,31 +6516,7 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2081,
-        "image_name": "synpic40426.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ATTRIB",
-        "question": "Is/Are the mass heterogenous? -yes/no",
-        "phrase_type": "frame",
-        "image_id": "40426",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2083,
-        "image_name": "synpic45364.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image abnormal?",
-        "phrase_type": "frame",
-        "image_id": "45364",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2085,
         "image_name": "synpic45364.jpg",
         "image_organ": "ABD",
         "answer": "Yes",
@@ -9240,18 +6564,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2089,
-        "image_name": "synpic53207.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is the gray-white matter junction abnormal?",
-        "phrase_type": "frame",
-        "image_id": "53207",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2090,
         "image_name": "synpic34054.jpg",
         "image_organ": "ABD",
@@ -9284,18 +6596,6 @@
         "question_type_origin": "PRES",
         "question": "Is any structure inflamed?",
         "phrase_type": "para",
-        "image_id": "34054",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2093,
-        "image_name": "synpic34054.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there inflammation?",
-        "phrase_type": "frame",
         "image_id": "34054",
         "question_type": "yes_no"
     },
@@ -9360,18 +6660,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2116,
-        "image_name": "synpic22794.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there air in the bowels?",
-        "phrase_type": "frame",
-        "image_id": "22794",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2126,
         "image_name": "synpic28210.jpg",
         "image_organ": "ABD",
@@ -9408,31 +6696,7 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2129,
-        "image_name": "synpic28210.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there kidneys?",
-        "phrase_type": "frame",
-        "image_id": "28210",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2136,
-        "image_name": "synpic52988.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are there cardiomegaly ?",
-        "phrase_type": "frame",
-        "image_id": "52988",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2138,
         "image_name": "synpic52988.jpg",
         "image_organ": "CHEST",
         "answer": "Yes",
@@ -9492,31 +6756,7 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2155,
-        "image_name": "synpic42210.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there tracheal deviation?",
-        "phrase_type": "frame",
-        "image_id": "42210",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2159,
-        "image_name": "synpic28210.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there bowel gas?",
-        "phrase_type": "frame",
-        "image_id": "28210",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2161,
         "image_name": "synpic28210.jpg",
         "image_organ": "ABD",
         "answer": "Yes",
@@ -9560,18 +6800,6 @@
         "question_type_origin": "PRES",
         "question": "Are there patchy infiltrates present?",
         "phrase_type": "freeform",
-        "image_id": "52988",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2165,
-        "image_name": "synpic52988.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there patchy infiltrates?",
-        "phrase_type": "frame",
         "image_id": "52988",
         "question_type": "yes_no"
     },
@@ -9624,18 +6852,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2178,
-        "image_name": "synpic32981.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is the intrahepatic duct dilated?",
-        "phrase_type": "frame",
-        "image_id": "32981",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2181,
         "image_name": "synpic28718.jpg",
         "image_organ": "ABD",
@@ -9668,18 +6884,6 @@
         "question_type_origin": "PRES",
         "question": "Is there an air fluid level present?",
         "phrase_type": "freeform",
-        "image_id": "28718",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2184,
-        "image_name": "synpic28718.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there air fluid levels?",
-        "phrase_type": "frame",
         "image_id": "28718",
         "question_type": "yes_no"
     },
@@ -9720,18 +6924,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2196,
-        "image_name": "synpic25105.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is there air in the patient's bowel?",
-        "phrase_type": "frame",
-        "image_id": "25105",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2209,
         "image_name": "synpic28987.jpg",
         "image_organ": "CHEST",
@@ -9764,18 +6956,6 @@
         "question_type_origin": "SIZE",
         "question": "Is the heart enlarged?",
         "phrase_type": "freeform",
-        "image_id": "28987",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2212,
-        "image_name": "synpic28987.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are there cardiomegaly?",
-        "phrase_type": "frame",
         "image_id": "28987",
         "question_type": "yes_no"
     },
@@ -9912,18 +7092,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2285,
-        "image_name": "synpic33892.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there septations in the patient's cyst?",
-        "phrase_type": "frame",
-        "image_id": "33892",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2291,
         "image_name": "synpic25105.jpg",
         "image_organ": "ABD",
@@ -9972,18 +7140,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2295,
-        "image_name": "synpic32981.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there mesenteric lymphadenopathy?",
-        "phrase_type": "frame",
-        "image_id": "32981",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2298,
         "image_name": "synpic24967.jpg",
         "image_organ": "ABD",
@@ -10020,31 +7176,7 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2301,
-        "image_name": "synpic24967.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there right conal fascia inflammation?",
-        "phrase_type": "frame",
-        "image_id": "24967",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2312,
-        "image_name": "synpic25105.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is/Are the liver normal?",
-        "phrase_type": "frame",
-        "image_id": "25105",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2314,
         "image_name": "synpic25105.jpg",
         "image_organ": "ABD",
         "answer": "Yes",
@@ -10124,18 +7256,6 @@
         "question_type_origin": "SIZE",
         "question": "Is there cardiomegaly?",
         "phrase_type": "freeform",
-        "image_id": "15006",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2332,
-        "image_name": "synpic15006.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is there cardiomegaly",
-        "phrase_type": "frame",
         "image_id": "15006",
         "question_type": "yes_no"
     },
@@ -10800,18 +7920,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2513,
-        "image_name": "synpic49862.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image abnormal?",
-        "phrase_type": "frame",
-        "image_id": "49862",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2516,
         "image_name": "synpic25105.jpg",
         "image_organ": "ABD",
@@ -10856,18 +7964,6 @@
         "question_type_origin": "ABN",
         "question": "Is this image abnormal?",
         "phrase_type": "freeform",
-        "image_id": "31116",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2535,
-        "image_name": "synpic31116.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image abnormal?",
-        "phrase_type": "frame",
         "image_id": "31116",
         "question_type": "yes_no"
     },
@@ -11724,18 +8820,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2789,
-        "image_name": "synpic31232.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is the appendix non-enlarged?",
-        "phrase_type": "frame",
-        "image_id": "31232",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2791,
         "image_name": "synpic31232.jpg",
         "image_organ": "ABD",
@@ -11796,18 +8880,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2803,
-        "image_name": "synpic32084.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there elevation of the right hemidiaphragm?",
-        "phrase_type": "frame",
-        "image_id": "32084",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2804,
         "image_name": "synpic42290.jpg",
         "image_organ": "ABD",
@@ -11816,18 +8888,6 @@
         "question_type_origin": "SIZE",
         "question": "Is the jejunal wall enlarged?",
         "phrase_type": "para",
-        "image_id": "42290",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2805,
-        "image_name": "synpic42290.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is the jejunal wall enlarged?",
-        "phrase_type": "frame",
         "image_id": "42290",
         "question_type": "yes_no"
     },
@@ -11904,30 +8964,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2838,
-        "image_name": "synpic39141.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "POS",
-        "question": "Is there a hypodensity located in the liver?",
-        "phrase_type": "frame",
-        "image_id": "39141",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2840,
-        "image_name": "synpic39141.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "POS",
-        "question": "Is there a hypodensity located in the liver?",
-        "phrase_type": "frame",
-        "image_id": "39141",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2846,
         "image_name": "synpic32727.jpg",
         "image_organ": "ABD",
@@ -11960,18 +8996,6 @@
         "question_type_origin": "PRES",
         "question": "Is the aorta in view?",
         "phrase_type": "freeform",
-        "image_id": "32727",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2849,
-        "image_name": "synpic32727.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is there an aorta in the image?",
-        "phrase_type": "frame",
         "image_id": "32727",
         "question_type": "yes_no"
     },
@@ -12012,18 +9036,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2853,
-        "image_name": "synpic42290.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "COLOR",
-        "question": "Is/Are the kidneys showing high level of contrast?",
-        "phrase_type": "frame",
-        "image_id": "42290",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2854,
         "image_name": "synpic22020.jpg",
         "image_organ": "ABD",
@@ -12056,18 +9068,6 @@
         "question_type_origin": "PRES",
         "question": "Are both kidneys visible?",
         "phrase_type": "para",
-        "image_id": "22020",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2857,
-        "image_name": "synpic22020.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Are both kidneys in the image?",
-        "phrase_type": "frame",
         "image_id": "22020",
         "question_type": "yes_no"
     },
@@ -12120,18 +9120,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2865,
-        "image_name": "synpic53228.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is the heart contour normal?",
-        "phrase_type": "frame",
-        "image_id": "53228",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2898,
         "image_name": "synpic22020.jpg",
         "image_organ": "ABD",
@@ -12144,18 +9132,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2899,
-        "image_name": "synpic22020.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "POS",
-        "question": "Is there oral contrast located in the colon?",
-        "phrase_type": "frame",
-        "image_id": "22020",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2900,
         "image_name": "synpic22020.jpg",
         "image_organ": "ABD",
@@ -12164,18 +9140,6 @@
         "question_type_origin": "POS",
         "question": "Is there oral contrast in the colon?",
         "phrase_type": "para",
-        "image_id": "22020",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2901,
-        "image_name": "synpic22020.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "POS",
-        "question": "Is there oral contrast located in the colon?",
-        "phrase_type": "frame",
         "image_id": "22020",
         "question_type": "yes_no"
     },
@@ -12240,18 +9204,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2915,
-        "image_name": "synpic40500.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "COLOR",
-        "question": "Is the CSF high signal intensity?",
-        "phrase_type": "frame",
-        "image_id": "40500",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2926,
         "image_name": "synpic42290.jpg",
         "image_organ": "ABD",
@@ -12276,31 +9228,7 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 2950,
-        "image_name": "synpic26764.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Are the lungs hyperinflated?",
-        "phrase_type": "frame",
-        "image_id": "26764",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 2953,
-        "image_name": "synpic38531.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES, ATTRIB",
-        "question": "Is the left hemodiaphragm flat?",
-        "phrase_type": "frame",
-        "image_id": "38531",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2955,
         "image_name": "synpic38531.jpg",
         "image_organ": "CHEST",
         "answer": "Yes",
@@ -12468,18 +9396,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 3162,
-        "image_name": "synpic22286.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are the pancreatic head large?",
-        "phrase_type": "frame",
-        "image_id": "22286",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 3175,
         "image_name": "synpic33889.jpg",
         "image_organ": "ABD",
@@ -12492,18 +9408,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 3176,
-        "image_name": "synpic33889.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image normal?",
-        "phrase_type": "frame",
-        "image_id": "33889",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 3177,
         "image_name": "synpic33889.jpg",
         "image_organ": "ABD",
@@ -12512,18 +9416,6 @@
         "question_type_origin": "ABN",
         "question": "Are these normal looking kidneys?",
         "phrase_type": "para",
-        "image_id": "33889",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 3178,
-        "image_name": "synpic33889.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image normal?",
-        "phrase_type": "frame",
         "image_id": "33889",
         "question_type": "yes_no"
     },
@@ -12624,18 +9516,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 3252,
-        "image_name": "synpic40096.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there Mass effect?",
-        "phrase_type": "frame",
-        "image_id": "40096",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 3278,
         "image_name": "synpic38630.jpg",
         "image_organ": "ABD",
@@ -12708,18 +9588,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 3296,
-        "image_name": "synpic32108.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "COLOR",
-        "question": "Is/Are there enhancement in the patient's gallbladder wall?",
-        "phrase_type": "frame",
-        "image_id": "32108",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 3297,
         "image_name": "synpic55464.jpg",
         "image_organ": "CHEST",
@@ -12752,18 +9620,6 @@
         "question_type_origin": "SIZE",
         "question": "Is there hilar lymphadenopathy?",
         "phrase_type": "para",
-        "image_id": "55464",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 3300,
-        "image_name": "synpic55464.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are there hilar lymphadenopathy?",
-        "phrase_type": "frame",
         "image_id": "55464",
         "question_type": "yes_no"
     },
@@ -12828,18 +9684,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 3407,
-        "image_name": "synpic24248.jpg",
-        "image_organ": "ABD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is/Are there ascites present ?",
-        "phrase_type": "frame",
-        "image_id": "24248",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 3411,
         "image_name": "synpic20375.jpg",
         "image_organ": "HEAD",
@@ -12896,18 +9740,6 @@
         "question_type_origin": "SIZE",
         "question": "Is hyperinflation depicted?",
         "phrase_type": "para",
-        "image_id": "12210",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 3462,
-        "image_name": "synpic12210.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Is/Are there hyperinflation?",
-        "phrase_type": "frame",
         "image_id": "12210",
         "question_type": "yes_no"
     },
@@ -13752,18 +10584,6 @@
         "question_type": "yes_no"
     },
     {
-        "question_id": 1395,
-        "image_name": "synpic40520.jpg",
-        "image_organ": "CHEST",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "PRES",
-        "question": "Is the trachea midline?",
-        "phrase_type": "freeform",
-        "image_id": "40520",
-        "question_type": "yes_no"
-    },
-    {
         "question_id": 1409,
         "image_name": "synpic59131.jpg",
         "image_organ": "HEAD",
@@ -13785,18 +10605,6 @@
         "question": "Is this image showing the chest?",
         "phrase_type": "freeform",
         "image_id": "31394",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 1686,
-        "image_name": "synpic38069.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "SIZE",
-        "question": "Are the ventricles enlarged?",
-        "phrase_type": "freeform",
-        "image_id": "38069",
         "question_type": "yes_no"
     },
     {
@@ -14073,18 +10881,6 @@
         "question": "Is pneumo intestinalis present?",
         "phrase_type": "freeform",
         "image_id": "23008",
-        "question_type": "yes_no"
-    },
-    {
-        "question_id": 2475,
-        "image_name": "synpic52248.jpg",
-        "image_organ": "HEAD",
-        "answer": "Yes",
-        "answer_type": "CLOSED",
-        "question_type_origin": "ABN",
-        "question": "Is this image abnormal?",
-        "phrase_type": "freeform",
-        "image_id": "52248",
         "question_type": "yes_no"
     },
     {

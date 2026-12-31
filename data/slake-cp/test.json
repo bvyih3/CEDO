@@ -23028,25 +23028,6 @@
         "question_type": "yes/no"
     },
     {
-        "image_id": 19,
-        "img_name": "xmlab19/source.jpg",
-        "question": "Does the picture contain spleen?",
-        "answer": "No",
-        "q_lang": "en",
-        "location": "Abdomen",
-        "modality": "MRI",
-        "answer_type": "CLOSED",
-        "base_type": "vqa",
-        "content_type": "Organ",
-        "triple": [
-            "vhead",
-            "_",
-            "_"
-        ],
-        "question_id": 598,
-        "question_type": "yes/no"
-    },
-    {
         "image_id": 190,
         "img_name": "xmlab190/source.jpg",
         "question": "Is the lung healthy?",

@@ -68,7 +68,7 @@ def update_paths(dataset):
         test_num_images         = 203
     elif dataset == 'vqa-rad-cp':
         trainval_num_images     = 307
-        test_num_images         = 270
+        test_num_images         = 250
     elif dataset == 'pathvqa':
         trainval_num_images    = 19654
         test_num_images         = 6719
